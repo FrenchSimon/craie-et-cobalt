@@ -1,6 +1,6 @@
 # Textes — Craie & Cobalt (site complet, 5 pages)
 
-> Version 1.15 — 2026-11-29 · Statut : **validé** (25/11 ; v1.1 : textes alternatifs des photos, parquet en point de Hongrie ; v1.2 : textes ajoutés pendant la direction artistique ; v1.3 : fiche projet en panneau latéral ; v1.4 : libellés du tableau des prestations pour les lecteurs d'écran ; v1.5 : appel à l'action de nouveau sur l'accueil seulement ; v1.6 : « La démarche » au lieu de « Notre démarche » sur la page Le studio ; v1.7 : mention « Studio fictif » sur la page Le studio, « (démo) » retiré des mentions du studio, de Réalisations et des avis de l'accueil ; v1.8 : formulaire de contact en 3 étapes ; v1.9 : pied de page en colonnes « Pages » et « Studio » ; v1.10 : page Mentions légales et confidentialité sur le modèle de Pistil & Ronce ; v1.11 : page Plan du site et son lien dans le pied de page ; v1.12 : page 404 « Cette page n'est pas sur le plan. » ; v1.13 : bouton haut de page ; v1.14 : plan d'accès de la page Contact et son crédit OpenStreetMap ; v1.15 : tarifs courts retirés des prestations de l'accueil, « liens désactivés » retiré du pied de page)
+> Version 1.15 — 2026-11-29 · Statut : **validé** (25/11 ; v1.1 : textes alternatifs des photos, parquet en point de Hongrie ; v1.2 : textes ajoutés pendant la direction artistique ; v1.3 : fiche projet en panneau latéral ; v1.4 : libellés du tableau des prestations pour les lecteurs d'écran ; v1.5 : appel à l'action de nouveau sur l'accueil seulement ; v1.6 : « La démarche » au lieu de « Notre démarche » sur la page Le studio ; v1.7 : mention « Studio fictif » sur la page Le studio, « (démo) » retiré des mentions du studio, de Réalisations et des avis de l'accueil ; v1.8 : formulaire de contact en 3 étapes ; v1.9 : pied de page en colonnes « Pages » et « Studio » ; v1.10 : page Mentions légales et confidentialité sur le modèle de Pistil & Ronce ; v1.11 : page Plan du site et son lien dans le pied de page ; v1.12 : page 404 « Cette page n'est pas sur le plan. » ; v1.13 : bouton haut de page ; v1.14 : plan d'accès de la page Contact et son crédit OpenStreetMap ; v1.15 : tarifs courts retirés des prestations de l'accueil, « liens désactivés » retiré du pied de page, icône Accueil dans le menu, appel à l'action « Un lieu à repenser ? »)
 > Ton : sobre, précis, assuré, vouvoiement. Phrases courtes. Haut de gamme sans emphase : on montre plutôt qu'on vante. Aucune promesse invérifiable.
 > Tout est fictif : studio, fondatrice, adresse, téléphone, e-mail, réalisations, avis.
 > - Adresse vérifiée le 25/11/2026 : aucune « rue des Tisseuses » à Lyon (Base Adresse Nationale) ; le nom existe dans d'autres communes (Saint-Jean-de-Moirans, Bilieu, Quintenas). Clin d'œil aux tisseuses de soie de la Croix-Rousse.
@@ -17,7 +17,7 @@ Studio fictif — Site réalisé par Simon Dabin · [Voir le code](https://githu
 
 ### Navigation
 
-Logo **Craie & Cobalt** (lien vers l'accueil) · Prestations · Réalisations · Le studio · **Parlons de votre projet** (bouton → Contact)
+Logo **Craie & Cobalt** (lien vers l'accueil) · icône maison (Accueil, écrit en toutes lettres dans le menu mobile) · Prestations · Réalisations · Le studio · **Parlons de votre projet** (bouton → Contact)
 
 ### Pied de page
 
@@ -113,7 +113,7 @@ Type `ProfessionalService` (schema.org n'a pas de type « architecte d'intérieu
 
 ### Appel à l'action
 
-**Titre :** Un projet en tête ?
+**Titre :** Un lieu à repenser ?
 **Texte :** Racontez-nous votre lieu et vos envies. Nous vous répondons sous 48 heures ouvrées.
 **Bouton :** Parlons de votre projet
 

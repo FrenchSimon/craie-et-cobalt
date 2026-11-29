@@ -44,7 +44,7 @@ const avis = [
 
     <div class="avis__pied">
       <p class="avis__mention">Avis fictifs.</p>
-      <p class="ui">
+      <p class="avis__lien">
         <span class="lien-fictif">Lire tous nos avis sur <span class="avis__insecable">Google<FlecheSortante /></span></span>
         <span class="fictif">Fictif</span>
       </p>
@@ -59,15 +59,22 @@ const avis = [
     gap: var(--pas-3);
   }
 
+  /*
+   * Sous-grille : guillemet, citation et auteur partagent les mêmes rangées d'une carte à l'autre,
+   * le filet au-dessus de l'auteur reste aligné quel que soit le nombre de lignes.
+   */
   .avis > li {
-    display: flex;
+    display: grid;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    row-gap: 0;
   }
 
   .avis__carte {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-    width: 100%;
+    display: grid;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    row-gap: 14px;
     padding: 26px 28px;
     border: 1px solid var(--filet);
     background: var(--craie-claire);
@@ -82,7 +89,6 @@ const avis = [
   }
 
   .avis__citation {
-    flex: 1;
     font-size: 21px;
     line-height: 1.45;
   }
@@ -106,6 +112,17 @@ const avis = [
     justify-content: space-between;
     gap: 12px var(--pas-4);
     margin-top: 20px;
+  }
+
+  /* Lien Google (désactivé) : même aspect que la source du plan d'accès (© contributeurs OpenStreetMap) */
+  .avis__lien {
+    color: var(--gris);
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .avis__lien .lien-fictif {
+    text-underline-offset: 4px;
   }
 
   .avis__insecable {

@@ -1,5 +1,5 @@
 ---
-/* Les 4 prestations en bref : cartes à pictogramme en 2 × 2, honoraires en pied de carte. */
+/* Les 4 prestations en bref : cartes à pictogramme en 2 × 2 (honoraires détaillés sur la page Prestations). */
 import TeteSection from '../TeteSection.astro';
 import Picto from '../Picto.astro';
 import { contact } from '../../data/navigation';
@@ -17,10 +17,6 @@ import { prestations } from '../../data/prestations';
           <span class="numero" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
           <h3>{prestation.titre}</h3>
           <p class="prestation__texte">{prestation.texte}</p>
-          <p class="prestation__tarif ui">
-            <span class="prestation__intitule">Honoraires</span>
-            {prestation.tarif}
-          </p>
         </li>
       ))}
     </ol>
@@ -48,9 +44,9 @@ import { prestations } from '../../data/prestations';
   .prestation {
     display: grid;
     grid-template-columns: 56px minmax(0, 1fr);
-    grid-template-rows: auto auto 1fr auto;
+    grid-template-rows: auto auto 1fr;
     gap: var(--pas-1) 28px;
-    padding: 36px 36px 28px;
+    padding: 36px;
     border: 0;
     background: var(--craie-claire);
     color: var(--graphite);
@@ -65,29 +61,8 @@ import { prestations } from '../../data/prestations';
   }
 
   .prestation__texte {
-    margin-bottom: 20px;
     font-size: 18px;
     line-height: 1.5;
-  }
-
-  /* Pied de carte : filet, intitulé « HONORAIRES », tarif court */
-  .prestation > .prestation__tarif {
-    grid-column: 1 / -1;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 4px 12px;
-    padding-top: var(--pas-2);
-    border-top: 1px solid var(--filet);
-  }
-
-  .prestation__intitule {
-    font-family: var(--mono);
-    font-size: 11px;
-    font-weight: 500;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--gris);
   }
 
   @media (max-width: 899.98px) {
@@ -99,7 +74,7 @@ import { prestations } from '../../data/prestations';
     .prestation {
       grid-template-columns: 44px minmax(0, 1fr);
       gap: var(--pas-1) 20px;
-      padding: 28px 20px 22px;
+      padding: 28px 20px;
     }
 
     .prestation :global(.prestation__picto) {

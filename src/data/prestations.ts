@@ -10,7 +10,7 @@ export interface Prestation {
   id: string;
   picto: NomPicto;
   titre: string;
-  /** Accueil : texte et tarif courts. */
+  /** Accueil : texte court ; tarif court repris sur la page Prestations. */
   texte: string;
   tarif: string;
   /** Page Prestations : détail. */

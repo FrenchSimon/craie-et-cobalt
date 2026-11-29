@@ -44,7 +44,7 @@ const avis = [
 
     <div class="avis__pied">
       <p class="avis__mention">Avis fictifs.</p>
-      <p class="ui">
+      <p class="avis__lien">
         <span class="lien-fictif">Lire tous nos avis sur <span class="avis__insecable">Google<FlecheSortante /></span></span>
         <span class="fictif">Fictif</span>
       </p>
@@ -106,6 +106,17 @@ const avis = [
     justify-content: space-between;
     gap: 12px var(--pas-4);
     margin-top: 20px;
+  }
+
+  /* Lien Google (désactivé) : même aspect que la source du plan d'accès (© contributeurs OpenStreetMap) */
+  .avis__lien {
+    color: var(--gris);
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .avis__lien .lien-fictif {
+    text-underline-offset: 4px;
   }
 
   .avis__insecable {

@@ -252,8 +252,13 @@ const numero = (index: number) => String(index + 1).padStart(2, '0');
     }
 
     /* Carrousel : les cartes défilent à l'horizontale, la suivante dépasse à droite */
+    /* Carrousel en grille (colonnes côte à côte) : les cartes gardent leur sous-grille,
+       les intitulés « Prix » et « Honoraires » restent alignés sous le nom le plus long */
     .comparatif__liste {
-      display: flex;
+      display: grid;
+      grid-template-columns: none;
+      grid-auto-flow: column;
+      grid-auto-columns: min(300px, 82%);
       gap: var(--pas-2);
       margin-inline: calc(-1 * var(--marge));
       padding-inline: var(--marge);
@@ -269,9 +274,6 @@ const numero = (index: number) => String(index + 1).padStart(2, '0');
     }
 
     .carte-prestation {
-      display: flex;
-      flex: 0 0 min(300px, 82%);
-      flex-direction: column;
       scroll-snap-align: start;
     }
 
@@ -302,7 +304,6 @@ const numero = (index: number) => String(index + 1).padStart(2, '0');
     }
 
     .carte-prestation__case--detail {
-      flex-grow: 1;
       padding-bottom: 28px;
     }
 

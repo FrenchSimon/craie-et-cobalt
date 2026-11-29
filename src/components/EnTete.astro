@@ -138,6 +138,23 @@ const page = (href: string) => (cheminNormalise(href) === courant ? 'page' : und
     display: none;
   }
 
+  /* De 900 à 1099 px, menu resserré (écarts de 20 px, mot-symbole de 200 px) : tout tient sur une ligne */
+  @media (min-width: 900px) and (max-width: 1099.98px) {
+    .en-tete__logo :global(svg) {
+      width: 200px;
+    }
+
+    .menu,
+    .menu__liens {
+      gap: 20px;
+    }
+  }
+
+  .menu__lien,
+  .menu__contact {
+    white-space: nowrap;
+  }
+
   /* Mobile : bouton 48 × 48 qui déroule le menu sous l'en-tête */
   @media (max-width: 899.98px) {
     .en-tete__logo :global(svg) {

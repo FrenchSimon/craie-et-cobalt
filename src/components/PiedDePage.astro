@@ -8,7 +8,7 @@ import RetourHaut from './RetourHaut.astro';
 import MotSymbole from '../../contenu/logo/mot-symbole.svg';
 import { menu, contact, cheminNormalise } from '../data/navigation';
 
-const pages = [...menu, { href: contact.href, texte: 'Contact' }];
+const pages = [{ href: '/', texte: 'Accueil' }, ...menu, { href: contact.href, texte: 'Contact' }];
 
 // Page courante signalée comme dans l'en-tête (aria-current="page")
 const courant = cheminNormalise(Astro.url.pathname);

@@ -187,6 +187,15 @@ const page = (href: string) => (cheminNormalise(href) === courant ? 'page' : und
     }
   }
 
+  /* Bureau : mot-symbole et accroche centrés, dans les deux sens, dans la moitié gauche */
+  @media (min-width: 900px) {
+    .pied__marque {
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+  }
+
   /* Tablette et mobile : mot-symbole sur toute la largeur, studio et pages côte à côte */
   @media (max-width: 899.98px) {
     .pied__marque {

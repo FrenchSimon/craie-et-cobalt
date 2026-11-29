@@ -1,5 +1,5 @@
 ---
-/* Appel à l'action en bas de page : bande graphite, titre et texte facultatifs, bouton vers Contact. */
+/* Appel à l'action en bas de page : bande cobalt, titre et texte facultatifs, bouton vers Contact. */
 import { contact } from '../data/navigation';
 
 interface Props {
@@ -10,8 +10,8 @@ interface Props {
 const { titre, texte } = Astro.props;
 ---
 
-<section class="appel-action fond-graphite" aria-labelledby="titre-appel-action">
-  <div class="appel-action__contenu conteneur grille-pied">
+<section class="appel-action" aria-labelledby="titre-appel-action">
+  <div class="appel-action__contenu conteneur">
     <div>
       <h2 id="titre-appel-action">{titre}</h2>
       {texte && <p class="appel-action__texte">{texte}</p>}
@@ -21,38 +21,25 @@ const { titre, texte } = Astro.props;
 </section>
 
 <style>
-  /* Moins d'espace en bas : le pied de page, graphite lui aussi, prend la suite sans rupture */
+  /* Bande cobalt (sur fond cobalt, tout passe en craie : 7,9:1), focus craie */
   .appel-action {
-    padding-block: var(--espace-section) clamp(48px, 5vw, 72px);
+    --focus: var(--craie);
+    padding-block: clamp(64px, 7vw, 104px);
+    background: var(--cobalt);
+    color: var(--craie);
   }
 
+  /* Contenu centré : titre, texte puis bouton, l'un sous l'autre */
   .appel-action__contenu {
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: column;
     align-items: center;
-    justify-content: space-between;
     gap: var(--pas-4);
+    text-align: center;
   }
 
   .appel-action__texte {
     max-width: 34em;
-    margin-top: 12px;
-    color: var(--gris-clair);
-  }
-
-  /* Dès 900 px, comme le pied de page (grille-pied) : texte sur 6 colonnes, bouton au début de la colonne « Studio » */
-  @media (min-width: 900px) {
-    .appel-action__contenu {
-      display: grid;
-    }
-
-    .appel-action__contenu > div {
-      grid-column: span 6;
-    }
-
-    .appel-action__contenu .bouton {
-      grid-column: 7 / -1;
-      justify-self: start;
-    }
+    margin: 12px auto 0;
   }
 </style>

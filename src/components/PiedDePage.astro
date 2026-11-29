@@ -52,7 +52,7 @@ const page = (href: string) => (cheminNormalise(href) === courant ? 'page' : und
         <span class="pied__separateur" aria-hidden="true">·</span>
         <a href="/plan-du-site" aria-current={page('/plan-du-site')}>Plan du site</a>
         <span class="pied__separateur" aria-hidden="true">·</span>
-        <span class="pied__reseaux">Instagram · LinkedIn <span class="pied__fictif">(fictifs, liens désactivés)</span></span>
+        <span class="pied__reseaux">Instagram · LinkedIn <span class="pied__fictif">(fictifs)</span></span>
       </p>
       <p class="pied__copyright">© 2026 Craie &amp; Cobalt — studio fictif</p>
     </div>
@@ -136,23 +136,16 @@ const page = (href: string) => (cheminNormalise(href) === courant ? 'page' : und
     display: inline-flex;
     align-items: center;
     min-height: 24px;
-    text-decoration: underline 1px;
+    text-decoration: underline 1px transparent;
     text-underline-offset: 4px;
     transition:
       color var(--transition),
       text-decoration-color var(--transition);
   }
 
+  /* Liens sans soulignement, soulignés au survol */
   .pied a:not(.pied__logo):hover {
     color: var(--gris-clair);
-  }
-
-  /* Pages : sans soulignement, souligné au survol */
-  .pied .pied__pages a {
-    text-decoration-color: transparent;
-  }
-
-  .pied .pied__pages a:hover {
     text-decoration-color: currentColor;
   }
 

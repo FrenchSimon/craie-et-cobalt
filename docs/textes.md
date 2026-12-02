@@ -1,6 +1,6 @@
 # Textes — Craie & Cobalt (site complet, 5 pages)
 
-> Version 1.15 — 2026-11-29 · Statut : **validé** (25/11 ; v1.1 : textes alternatifs des photos, parquet en point de Hongrie ; v1.2 : textes ajoutés pendant la direction artistique ; v1.3 : fiche projet en panneau latéral ; v1.4 : libellés du tableau des prestations pour les lecteurs d'écran ; v1.5 : appel à l'action de nouveau sur l'accueil seulement ; v1.6 : « La démarche » au lieu de « Notre démarche » sur la page Le studio ; v1.7 : mention « Studio fictif » sur la page Le studio, « (démo) » retiré des mentions du studio, de Réalisations et des avis de l'accueil ; v1.8 : formulaire de contact en 3 étapes ; v1.9 : pied de page en colonnes « Pages » et « Studio » ; v1.10 : page Mentions légales et confidentialité sur le modèle de Pistil & Ronce ; v1.11 : page Plan du site et son lien dans le pied de page ; v1.12 : page 404 « Cette page n'est pas sur le plan. » ; v1.13 : bouton haut de page ; v1.14 : plan d'accès de la page Contact et son crédit OpenStreetMap ; v1.15 : tarifs courts retirés des prestations de l'accueil, « liens désactivés » retiré du pied de page, icône Accueil dans le menu, appel à l'action « Un lieu à repenser ? » sur l'accueil et Réalisations, Accueil dans les pages du pied de page)
+> Version 1.16 · 2026-12-02 · Statut : **validé** (25/11 ; v1.1 : textes alternatifs des photos, parquet en point de Hongrie ; v1.2 : textes ajoutés pendant la direction artistique ; v1.3 : fiche projet en panneau latéral ; v1.4 : libellés du tableau des prestations pour les lecteurs d'écran ; v1.5 : appel à l'action de nouveau sur l'accueil seulement ; v1.6 : « La démarche » au lieu de « Notre démarche » sur la page Le studio ; v1.7 : mention « Studio fictif » sur la page Le studio, « (démo) » retiré des mentions du studio, de Réalisations et des avis de l'accueil ; v1.8 : formulaire de contact en 3 étapes ; v1.9 : pied de page en colonnes « Pages » et « Studio » ; v1.10 : page Mentions légales et confidentialité sur le modèle de Pistil & Ronce ; v1.11 : page Plan du site et son lien dans le pied de page ; v1.12 : page 404 « Cette page n'est pas sur le plan. » ; v1.13 : bouton haut de page ; v1.14 : plan d'accès de la page Contact et son crédit OpenStreetMap ; v1.15 : tarifs courts retirés des prestations de l'accueil, « liens désactivés » retiré du pied de page, icône Accueil dans le menu, appel à l'action « Un lieu à repenser ? » sur l'accueil et Réalisations, Accueil dans les pages du pied de page ; v1.16 : tirets quadratins retirés des textes visibles)
 > Ton : sobre, précis, assuré, vouvoiement. Phrases courtes. Haut de gamme sans emphase : on montre plutôt qu'on vante. Aucune promesse invérifiable.
 > Tout est fictif : studio, fondatrice, adresse, téléphone, e-mail, réalisations, avis.
 > - Adresse vérifiée le 25/11/2026 : aucune « rue des Tisseuses » à Lyon (Base Adresse Nationale) ; le nom existe dans d'autres communes (Saint-Jean-de-Moirans, Bilieu, Quintenas). Clin d'œil aux tisseuses de soie de la Croix-Rousse.
@@ -13,7 +13,7 @@
 
 ### Bandeau (en haut, toujours visible)
 
-Studio fictif — Site réalisé par Simon Dabin · [Voir le code](https://github.com/FrenchSimon/craie-et-cobalt)
+Studio fictif · Site réalisé par Simon Dabin · [Voir le code](https://github.com/FrenchSimon/craie-et-cobalt)
 
 ### Navigation
 
@@ -24,7 +24,7 @@ Logo **Craie & Cobalt** (lien vers l'accueil) · icône maison (Accueil, écrit 
 - Logo **Craie & Cobalt** (lien vers l'accueil) — Architecture intérieure à Lyon
 - **Studio :** 12 rue des Tisseuses, 69004 Lyon · 04 65 71 38 12 · bonjour@craie-et-cobalt.fr *(fictifs)* · Sur rendez-vous, du lundi au vendredi
 - **Pages :** Accueil · Prestations · Réalisations · Le studio · Contact
-- Mentions légales et confidentialité · Plan du site · Instagram · LinkedIn *(fictifs)* · © 2026 Craie & Cobalt — studio fictif
+- Mentions légales et confidentialité · Plan du site · Instagram · LinkedIn *(fictifs)* · © 2026 Craie & Cobalt · studio fictif
 
 ### Textes pour les lecteurs d'écran (invisibles)
 
@@ -40,7 +40,7 @@ Type `ProfessionalService` (schema.org n'a pas de type « architecte d'intérieu
 
 ## 1. Accueil
 
-**Title :** Craie & Cobalt — Architecte d'intérieur à Lyon · rénovation et aménagement
+**Title :** Craie & Cobalt | Architecte d'intérieur à Lyon · rénovation et aménagement
 **Meta description :** Studio d'architecture intérieure à Lyon. Rénovation d'appartements et de maisons, aménagement de boutiques et de bureaux, de la première visite à la remise des clés.
 
 ### Accroche
@@ -55,7 +55,7 @@ Type `ProfessionalService` (schema.org n'a pas de type « architecte d'intérieu
 
 **Image :** croquis au crayon de l'haussmannien d'Ainay (texte alternatif : « Croquis au crayon de la salle à manger haussmannienne : moulures, cheminée, lustre, parquet en point de Hongrie »)
 
-**Légende de l'image :** Croquis · Haussmannien, Ainay — 140 m²
+**Légende de l'image :** Croquis · Haussmannien, Ainay · 140 m²
 
 ### Réalisations phares
 
@@ -121,7 +121,7 @@ Type `ProfessionalService` (schema.org n'a pas de type « architecte d'intérieu
 
 ## 2. Prestations
 
-**Title :** Prestations — Craie & Cobalt, architecte d'intérieur à Lyon
+**Title :** Prestations | Craie & Cobalt, architecte d'intérieur à Lyon
 **Meta description :** Visite-conseil, conception complète, suivi de chantier et aménagement de lieux professionnels à Lyon. Honoraires clairs, devis détaillé avant tout engagement.
 
 **Titre :** Nos prestations
@@ -131,7 +131,7 @@ Type `ProfessionalService` (schema.org n'a pas de type « architecte d'intérieu
 
 **Pour qui :** vous hésitez, vous voulez un regard extérieur avant de vous lancer.
 **Inclus :** 2 heures sur place · analyse des volumes, de la lumière et des circulations · pistes d'aménagement, de couleurs et de matériaux · compte rendu écrit sous une semaine.
-**Prix :** 250 € — déduits si vous confiez ensuite la conception au studio.
+**Prix :** 250 €, déduits si vous confiez ensuite la conception au studio.
 
 ### Conception complète
 
@@ -164,7 +164,7 @@ Le studio est assuré en responsabilité civile professionnelle et en garantie d
 
 ## 3. Réalisations
 
-**Title :** Réalisations — Craie & Cobalt, architecte d'intérieur à Lyon
+**Title :** Réalisations | Craie & Cobalt, architecte d'intérieur à Lyon
 **Meta description :** Appartements, maisons, boutiques et bureaux rénovés à Lyon et dans la métropole : photos, surface, durée et budget de chaque projet.
 
 **Surtitre :** Lyon et la métropole
@@ -209,7 +209,7 @@ Le studio est assuré en responsabilité civile professionnelle et en garantie d
 
 ## 4. Le studio
 
-**Title :** Le studio — Margaux Delorme, architecte d'intérieur à Lyon
+**Title :** Le studio | Margaux Delorme, architecte d'intérieur à Lyon
 **Meta description :** Craie & Cobalt est le studio de Margaux Delorme, architecte d'intérieur à Lyon. Une démarche précise, des artisans de confiance et une seule interlocutrice.
 
 **Titre :** Le studio
@@ -246,7 +246,7 @@ Lyon et la métropole : Villeurbanne, Caluire-et-Cuire, Écully, Tassin-la-Demi-
 
 ## 5. Contact
 
-**Title :** Contact — Craie & Cobalt, architecte d'intérieur à Lyon
+**Title :** Contact | Craie & Cobalt, architecte d'intérieur à Lyon
 **Meta description :** Parlez-nous de votre projet de rénovation ou d'aménagement à Lyon. Réponse sous 48 heures ouvrées, visite-conseil sur rendez-vous.
 
 **Titre :** Parlons de votre projet
@@ -286,7 +286,7 @@ Sans JavaScript, les 3 étapes s'affichent les unes sous les autres, sans les bo
 
 **Intitulé :** Coordonnées
 
-- 12 rue des Tisseuses, 69004 Lyon — sur rendez-vous
+- 12 rue des Tisseuses, 69004 Lyon, sur rendez-vous
 - 04 65 71 38 12
 - bonjour@craie-et-cobalt.fr
 *(Coordonnées fictives.)*
@@ -308,7 +308,7 @@ Sans JavaScript, les 3 étapes s'affichent les unes sous les autres, sans les bo
 
 > v1.10, validé le 26/11/2026 : structure et textes repris de Pistil & Ronce, adaptés au studio.
 
-- **Title :** Mentions légales — Craie & Cobalt (studio fictif)
+- **Title :** Mentions légales | Craie & Cobalt (studio fictif)
 - **Meta description :** Éditeur, hébergeur et crédits du site de démonstration Craie & Cobalt, studio fictif. Aucune donnée collectée, aucun cookie.
 
 **Titre :** Mentions légales et confidentialité
@@ -350,7 +350,7 @@ Sans JavaScript, les 3 étapes s'affichent les unes sous les autres, sans les bo
 
 > v1.11, validé le 26/11/2026 : second système de navigation (RGAA, critère 12.1).
 
-- **Title :** Plan du site — Craie & Cobalt (studio fictif)
+- **Title :** Plan du site | Craie & Cobalt (studio fictif)
 - **Meta description :** Toutes les pages du site de démonstration Craie & Cobalt, studio fictif d'architecture intérieure à Lyon, et les six fiches projet.
 
 **Titre :** Plan du site (sans chapeau)
@@ -365,7 +365,7 @@ Sans JavaScript, les 3 étapes s'affichent les unes sous les autres, sans les bo
 
 > v1.12, validé le 26/11/2026 : titre « Cette pièce n'existe pas. » remplacé, surtitre et meta description ajoutés ; sans illustration pour l'instant.
 
-**Title :** Page introuvable — Craie & Cobalt
+**Title :** Page introuvable | Craie & Cobalt
 **Meta description :** Cette page n'existe pas sur le site de démonstration Craie & Cobalt, studio fictif d'architecture intérieure à Lyon.
 **Surtitre :** Erreur 404
 **Titre :** Cette page n'est pas sur le plan.

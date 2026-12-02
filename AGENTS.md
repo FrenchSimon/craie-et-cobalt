@@ -2,6 +2,8 @@
 
 Toujours répondre en français (messages, synthèses, commentaires, docs, commits). Le site est en français uniquement.
 
+N'utilise jamais les tirets quadratins (U+2014).
+
 ## Projet
 
 Site vitrine **complet (5 pages)** de Craie & Cobalt, studio **fictif** de Margaux Delorme, architecte d'intérieur à Lyon. Deuxième démo du portfolio de Simon Dabin : prouver l'offre « site vitrine complet » et trancher son **délai** (2 à 3 semaines) et son **niveau de design** (base commune adaptée ou sur mesure). Style : contemporain, graphique, haut de gamme.

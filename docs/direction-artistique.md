@@ -104,7 +104,7 @@ Croquis au crayon (trait graphite tremblé par un filtre SVG `feTurbulence`, hac
 | `croquis-haussmann.svg` (720 × 680) | Image de l'accroche de l'accueil, prioritaire (LCP) | « Croquis au crayon de la salle à manger haussmannienne : moulures, cheminée, lustre, parquet en point de Hongrie » |
 | `salle-1-releve.svg` … `salle-4-livraison.svg` (640 × 440) | Démarche : la même pièce en 4 états (relevé, esquisse, chantier, livraison) | `alt=""` : l'onglet voisin donne déjà le nom et le texte de l'étape |
 
-Légende de l'accroche en ligne de cote : « CROQUIS · HAUSSMANNIEN, AINAY — 140 m² ».
+Légende de l'accroche en ligne de cote : « CROQUIS · HAUSSMANNIEN, AINAY · 140 m² ».
 
 ### Photos et étalonnage
 

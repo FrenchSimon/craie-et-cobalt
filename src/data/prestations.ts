@@ -39,7 +39,7 @@ export const prestations: Prestation[] = [
     ],
     intituleHonoraires: 'Prix',
     montant: '250 €',
-    honoraires: '— déduits si vous confiez ensuite la conception au studio.',
+    honoraires: 'déduits si vous confiez ensuite la conception au studio.',
   },
   {
     id: 'conception-complete',

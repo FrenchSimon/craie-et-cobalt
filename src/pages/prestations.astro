@@ -5,7 +5,7 @@ import Picto from '../components/Picto.astro';
 import { contact } from '../data/navigation';
 import { prestations } from '../data/prestations';
 
-const title = "Prestations — Craie & Cobalt, architecte d'intérieur à Lyon";
+const title = "Prestations | Craie & Cobalt, architecte d'intérieur à Lyon";
 const description =
   "Visite-conseil, conception complète, suivi de chantier et aménagement de lieux professionnels à Lyon. Honoraires clairs, devis détaillé avant tout engagement.";
 
@@ -52,7 +52,7 @@ const numero = (index: number) => String(index + 1).padStart(2, '0');
               </ul>
             </div>
             <div class="carte-prestation__case carte-prestation__case--detail">
-              <p>{prestation.montant ? `${prestation.montant} ${prestation.honoraires}` : prestation.honoraires}</p>
+              <p>{prestation.montant ? `${prestation.montant}, ${prestation.honoraires}` : prestation.honoraires}</p>
             </div>
           </li>
         ))}
